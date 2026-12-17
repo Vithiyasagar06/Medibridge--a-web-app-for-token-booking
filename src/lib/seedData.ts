@@ -235,7 +235,7 @@ export const INITIAL_SEED_STATE: StoreState = {
       notes: "Lower back stiffness",
     },
 
-    // Historical Completed Visits for Aarav Sharma (Swiggy-style Visit History)
+    // Historical Completed Visits for Aarav Sharma (Digital Visit History)
     {
       id: "tok_hist_094",
       tokenCode: "MB-094",

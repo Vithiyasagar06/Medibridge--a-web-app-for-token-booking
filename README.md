@@ -1,6 +1,6 @@
 # Medi-Bridge
 
-> **Swiggy-simple clinic token booking, live queue tracking, priority re-entry, and digital visit receipts.**
+> **Smart clinic token booking, live queue tracking, priority re-entry, and digital visit receipts.**
 
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)

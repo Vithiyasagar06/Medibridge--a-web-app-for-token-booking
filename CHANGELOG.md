@@ -16,7 +16,7 @@ The format follows [Semantic Versioning](https://semver.org/).
 - **Patient Core Flows**:
   - **Book & Track Token**: McDonald's-style short token IDs (`MB-101`), live serving indicator, people ahead, predicted wait (`people_ahead × avg_consult_minutes`), and progress bar
   - **Choose Clinic & Doctor**: Clinic filter pills, search, live queue count, approximate wait time, and 1-tap booking
-  - **Visit History & Digital Receipts**: Swiggy-style visit history with "Total Clinic Visits" card and printable receipt modal
+  - **Visit History & Digital Receipts**: Chronological visit history with "Total Clinic Visits" card and printable receipt modal
 - **Clinic Admin Live Queue Desk**:
   - **Skip / Hold** for absent patients (immediately shifts queue up)
   - **Re-join Next** priority re-entry directly after the currently serving patient

@@ -106,7 +106,7 @@ export function AuthView() {
                   Medi-Bridge
                 </span>
                 <p className="text-xs text-[#CBE0D1]">
-                  Swiggy-simple clinic token booking
+                  Smart clinic token booking &amp; live queue
                 </p>
               </div>
             </div>

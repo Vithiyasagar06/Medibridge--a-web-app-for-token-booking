@@ -68,7 +68,7 @@ export function PatientDashboard() {
       );
   }, [state.tokens, currentUser]);
 
-  // Patient's completed visit history (Swiggy order history style, newest first)
+  // Patient's completed visit history (chronological, newest first)
   const myVisitHistory = useMemo(() => {
     if (!currentUser) return [];
     return state.tokens
@@ -683,7 +683,7 @@ export function PatientDashboard() {
         </div>
       )}
 
-      {/* FEATURE 3: MEDICAL & VISIT HISTORY (SWIGGY ORDER HISTORY STYLE) */}
+      {/* FEATURE 3: MEDICAL & VISIT HISTORY */}
       {activeTab === "history" && (
         <div className="space-y-5">
           {/* Summary Stat Card: Total Clinic Visits */}
@@ -717,7 +717,7 @@ export function PatientDashboard() {
             </div>
           </div>
 
-          {/* Chronological Swiggy-Style Order History List */}
+          {/* Chronological Digital Visit History List */}
           <div className="space-y-3.5">
             {myVisitHistory.length === 0 ? (
               <div className="rounded-2xl bg-white p-8 shadow-card border border-[#E6ECE7] text-center">
@@ -950,7 +950,7 @@ export function PatientDashboard() {
         </div>
       ) : null}
 
-      {/* Swiggy-Style Receipt Modal */}
+      {/* Digital Visit Receipt Modal */}
       <VisitReceiptModal
         token={selectedReceiptToken}
         clinic={

@@ -5,7 +5,7 @@ import { MediBridgeProvider } from "@/lib/store";
 export const metadata: Metadata = {
   title: "Medi-Bridge — Smart Clinic Token Booking & Live Queue",
   description:
-    "Swiggy-simple clinic token booking, real-time wait predictions, priority re-entry queues, and digital visit receipts.",
+    "Smart clinic token booking, real-time wait predictions, priority re-entry queues, and digital visit receipts.",
 };
 
 export default function RootLayout({

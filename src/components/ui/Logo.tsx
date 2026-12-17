@@ -1,14 +1,16 @@
 import React from "react";
 
 export function BrandLogo({
-  size = 32,
+  size = 34,
   variant = "light",
 }: {
   size?: number;
   variant?: "light" | "dark";
 }) {
-  const petalFill = variant === "light" ? "#CBE0D1" : "#265134";
-  const centerFill = variant === "light" ? "#FFFFFF" : "#346A46";
+  const isLight = variant === "light";
+  const bg = isLight ? "#FFFFFF" : "#265134";
+  const fg = isLight ? "#265134" : "#FFFFFF";
+  const ring = isLight ? "#CBE0D1" : "#CBE0D1";
 
   return (
     <svg
@@ -17,28 +19,31 @@ export function BrandLogo({
       viewBox="0 0 40 40"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      aria-label="Medi-Bridge logo"
+      aria-label="Medi-Bridge MB logo"
+      className="shrink-0"
     >
-      <path
-        d="M20 7C16.5 12.5 15.2 18.2 20 28C24.8 18.2 23.5 12.5 20 7Z"
-        fill={centerFill}
+      <rect
+        x="1.5"
+        y="1.5"
+        width="37"
+        height="37"
+        rx="10"
+        fill={bg}
+        stroke={ring}
+        strokeWidth="1.5"
       />
-      <path
-        d="M18.2 27.6C12.2 25.5 8.4 20.5 7.5 13.5C13.2 14.5 16.8 18.8 18.2 27.6Z"
-        fill={petalFill}
-        fillOpacity="0.92"
-      />
-      <path
-        d="M21.8 27.6C27.8 25.5 31.6 20.5 32.5 13.5C26.8 14.5 23.2 18.8 21.8 27.6Z"
-        fill={petalFill}
-        fillOpacity="0.92"
-      />
-      <path
-        d="M12 31.5C15.5 29.8 24.5 29.8 28 31.5"
-        stroke={centerFill}
-        strokeWidth="2.2"
-        strokeLinecap="round"
-      />
+      <text
+        x="20"
+        y="25.5"
+        textAnchor="middle"
+        fill={fg}
+        fontFamily="Georgia, 'Times New Roman', Times, serif"
+        fontWeight="700"
+        fontSize="17"
+        letterSpacing="-0.8"
+      >
+        MB
+      </text>
     </svg>
   );
 }
