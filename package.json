@@ -9,7 +9,8 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "test": "tsc -p tsconfig.test.json && node --test .test-dist/lib/__tests__/queue.test.js"
+    "test": "tsc -p tsconfig.test.json && node --test .test-dist/lib/__tests__/queue.test.js",
+    "export:html": "node scripts/build-standalone-html.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1",
@@ -23,6 +24,7 @@
     "@types/react": "^19.0.10",
     "@types/react-dom": "^19.0.4",
     "autoprefixer": "^10.4.21",
+    "esbuild": "^0.28.2",
     "eslint": "^9.22.0",
     "eslint-config-next": "^15.2.4",
     "postcss": "^8.5.3",

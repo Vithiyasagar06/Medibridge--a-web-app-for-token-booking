@@ -145,11 +145,12 @@ npm install
 
 ### 2. Run Locally (Zero-Config Demo Mode)
 
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000). No environment variables are required for instant preview!
+- **Instant Standalone HTML (No Server Required)**: Double-click [`Medi-Bridge.html`](./Medi-Bridge.html) in your browser anytime (regenerate via `npm run export:html`).
+- **Next.js Dev Server**:
+  ```bash
+  npm run dev
+  ```
+  Open [http://localhost:3000](http://localhost:3000). No environment variables are required for instant preview!
 
 ### 3. Enable Supabase Real-Time (Optional)
 
